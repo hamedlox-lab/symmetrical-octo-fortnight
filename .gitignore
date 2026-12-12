@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.env
+.env.*
+data/orders/
+data/price-state.json
+.grok/
+artifacts/
+.node_modules.lock
+.node_modules.tmp*
